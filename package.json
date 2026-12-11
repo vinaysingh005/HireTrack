@@ -1,0 +1,20 @@
+{
+  "name": "hiretrack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HireTrack - Smart Internship & Job Recruitment Portal (MERN Stack)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "test:client": "npm --prefix client test",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "concurrently": "^9.1.2"
+  }
+}
